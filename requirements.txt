@@ -1,0 +1,21 @@
+# Dependencias del proyecto Clinical NLP Pipeline
+# Valentin Moreno Vasquez - Ingeniero Biomedico, Especialista en IA
+#
+# Instalar todo con:
+#   pip install -r requirements.txt
+
+# --- API ---
+fastapi==0.111.0
+uvicorn==0.29.0
+pydantic==2.7.1
+
+# --- NLP Biomedico con HuggingFace ---
+transformers==4.40.0
+torch==2.3.0
+
+# --- Tests ---
+pytest==8.2.0
+
+# --- Utiles ---
+jupyter==1.0.0
+pandas==2.2.2

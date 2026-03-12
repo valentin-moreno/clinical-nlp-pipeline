@@ -1,0 +1,37 @@
+[
+  {
+    "nota_id": "nota_001",
+    "descripcion": "Insuficiencia cardiaca descompensada — espanol",
+    "texto": "Paciente masculino de 65 anos con antecedente de diabetes mellitus tipo 2 e hipertension arterial de larga data. Consulta por disnea progresiva de 3 dias de evolucion y edema en miembros inferiores. Al examen: PA: 160/95 mmHg, FC: 102 lpm, SpO2: 91%, temperatura 37.1°C. Se solicita ECG, radiografia de torax y hemograma. Hemoglobina: 11.2 g/dL. Se inicia furosemida 40mg IV, se ajusta metformina y se agrega lisinopril 10mg. Impresion diagnostica: insuficiencia cardiaca descompensada con anemia leve."
+  },
+  {
+    "nota_id": "nota_002",
+    "descripcion": "Neumonia adquirida en comunidad — espanol",
+    "texto": "Paciente femenina de 45 anos, sin antecedentes patologicos relevantes. Consulta por cefalea intensa, fiebre de 38.9°C y tos productiva de 4 dias de evolucion. SpO2: 94%, FC: 98 lpm. Hemograma con leucocitosis 14.500. Radiografia de torax con infiltrado en lobulo inferior derecho compatible con neumonia. Se inicia azitromicina 500mg via oral por 5 dias y se indica antipireticos. Control en 72 horas."
+  },
+  {
+    "nota_id": "nota_003",
+    "descripcion": "NSTEMI con fibrilacion auricular — ingles",
+    "texto": "72 year old male with history of COPD and atrial fibrillation presents with chest pain and dizziness for 2 hours. HR: 130 bpm, BP: 90/60 mmHg, SpO2: 88%. ECG shows NSTEMI with ST depression in V4-V6. Started on heparin infusion and metoprolol 25mg. Echocardiogram ordered. Patient referred to catheterization lab. Troponin elevated at 2.4 ng/mL."
+  },
+  {
+    "nota_id": "nota_004",
+    "descripcion": "Diabetes tipo 2 descompensada con cetoacidosis — espanol",
+    "texto": "Paciente masculino 38 anos, diabetico tipo 2 en tratamiento con insulina glargina. Acude a urgencias por nauseas, vomito y dolor abdominal difuso desde ayer. Glucosa: 420 mg/dL, pH arterial 7.21, bicarbonato 12 mEq/L. Diagnostico: cetoacidosis diabetica. Se inicia hidratacion IV, infusion de insulina y reposicion de potasio. FC: 118 lpm, PA: 100/70 mmHg. Creatinina: 1.8 mg/dL sugestivo de lesion renal aguda prerenal."
+  },
+  {
+    "nota_id": "nota_005",
+    "descripcion": "Sepsis de origen urinario — espanol",
+    "texto": "Mujer de 78 anos con antecedente de enfermedad renal cronica estadio 3 e hipotiroidismo en manejo con levotiroxina. Ingresa por fiebre 39.2°C, confusion y disuria de 2 dias. PA: 85/55 mmHg, FC: 122 lpm, SpO2: 93%. Leucocitos 18.200, creatinina 3.1 mg/dL. Urocultivo pendiente. Se inicia ciprofloxacina IV y solucion salina 0.9%. Diagnostico: sepsis de foco urinario con disfuncion renal aguda sobre cronica."
+  },
+  {
+    "nota_id": "nota_006",
+    "descripcion": "Asma aguda severa — ingles",
+    "texto": "19 year old female with known asthma presents with severe shortness of breath and wheezing after exercise. SpO2: 89%, HR: 110 bpm, BP: 120/80 mmHg. Peak flow 35% of predicted. Started on nebulized albuterol and ipratropium every 20 minutes x3. IV methylprednisolone 125mg administered. Chest X-ray shows hyperinflation, no pneumonia. After treatment SpO2 improved to 96%. Discharged with prednisone taper and salbutamol inhaler."
+  },
+  {
+    "nota_id": "nota_007",
+    "descripcion": "ACV isquemico — espanol mixto con terminos tecnicos",
+    "texto": "Paciente masculino 60 anos, hipertenso y fumador, traido por ambulancia por hemiparesia derecha de inicio subito y afasia hace 90 minutos. PA: 185/105 mmHg, glucosa: 148 mg/dL. TAC de craneo sin hemorragia. Diagnostico de accidente cerebrovascular isquemico. Se administra alteplasa IV dentro de ventana terapeutica. Se inicia aspirina 100mg y atorvastatina 80mg. Ingresa a UCI neurologica para monitorizacion. Resonancia magnetica pendiente."
+  }
+]
